@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796925720|3719701';
+const CACHE_VERSION = '1796927425|2049339';
 /** @type {string} */
 const CACHE_PREFIX = 'Mabel's Market-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
